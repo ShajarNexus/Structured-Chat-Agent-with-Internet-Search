@@ -36,8 +36,8 @@ Structured Chat Agent with Internet Search/
 ├── .env
 ├── .gitignore
 ├── requirements.txt
-└── docs/
-    ├── README.md
+├── README.md
+└── structured_chat_agent_documentation/
     ├── architecture.md
     ├── workflow.md
     └── limitations.md
